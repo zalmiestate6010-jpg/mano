@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iman, You Are My Favorite Place.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+        <!-- A placeholder instrumental music source -->
+        <source src="https://assets.mixkit.co/music/preview/mixkit-beautiful-dream-493.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Toggle & Theme Toggle -->
+    <div class="controls">
+        <button id="themeToggle" class="control-btn" aria-label="Toggle Theme">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button id="musicToggle" class="control-btn" aria-label="Toggle Music">
+            <i class="fas fa-music"></i>
+        </button>
+    </div>
+
+    <!-- Floating Notes Container -->
+    <div id="floatingNotes"></div>
+
+    <!-- Background Elements -->
+    <div class="parallax-bg" id="parallaxBg"></div>
+    <div class="sparkles-container" id="sparklesContainer"></div>
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="pulse-container">
+                <div class="heart-pulse">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h1 class="elegant-heading">
+                    Hi Iman...<br>
+                    You have no idea how much I love you.
+                </h1>
+            </div>
+            <div class="typing-container">
+                <span id="typingText"></span><span class="cursor">|</span>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span>Scroll down</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why You Are Different Section -->
+    <section class="why-different" id="whyDifferent">
+        <h2 class="section-title">Why You Are Different</h2>
+        <div class="cards-grid">
+            <div class="glass-card" data-tilt>
+                <div class="card-icon"><i class="fas fa-palette"></i></div>
+                <h3>Your Creativity</h3>
+                <p>"As a BN Interior Design queen, you design spaces... but you redesigned my whole world."</p>
+            </div>
+            <div class="glass-card" data-tilt>
+                <div class="card-icon"><i class="far fa-eye"></i></div>
+                <h3>Your Eyes</h3>
+                <p>"They look at me like I matter."</p>
+            </div>
+            <div class="glass-card" data-tilt>
+                <div class="card-icon"><i class="far fa-smile-beam"></i></div>
+                <h3>Your Smile</h3>
+                <p>"My daily addiction."</p>
+            </div>
+            <div class="glass-card" data-tilt>
+                <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Your Nature</h3>
+                <p>"Soft. Sensible. Pure."</p>
+            </div>
+            <div class="glass-card" data-tilt>
+                <div class="card-icon"><i class="fas fa-microphone-alt"></i></div>
+                <h3>Your Voice</h3>
+                <p>"I replay it in my head."</p>
+            </div>
+            <div class="glass-card" data-tilt>
+                <div class="card-icon"><i class="fas fa-dove"></i></div>
+                <h3>My Peace</h3>
+                <p>"When I talk to you, everything slows down."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Things That Make You, You Section -->
+    <section class="make-you-you" id="makeYouYou">
+        <h2 class="section-title">Things That Make You, You</h2>
+        <div class="icons-container">
+            <div class="cute-icon-wrapper">
+                <div class="cute-icon ramen">🍜<span class="steam">〰️</span></div>
+                <span>Ramen</span>
+            </div>
+            <div class="cute-icon-wrapper">
+                <div class="cute-icon donuts">🍩</div>
+                <span>Donuts</span>
+            </div>
+            <div class="cute-icon-wrapper">
+                <div class="cute-icon gummies">🍬</div>
+                <span>Gummies</span>
+            </div>
+            <div class="cute-icon-wrapper">
+                <div class="cute-icon snacks">🍫</div>
+                <span>Snacks</span>
+            </div>
+            <div class="cute-icon-wrapper">
+                <div class="cute-icon design">🎨</div>
+                <span>Design Boards</span>
+            </div>
+            <div class="cute-icon-wrapper">
+                <div class="cute-icon house">🏡</div>
+                <span>Dream House</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Promise Section -->
+    <section class="promise-section blurred-bg" id="promise">
+        <div class="promise-content">
+            <h2 class="section-title romantic-font">My Promise</h2>
+            <div class="promise-text">
+                <p class="highlight-text">"I am not just loving you for today.<br>I am building myself for our tomorrow."</p>
+                <ul class="promise-list">
+                    <li>Working hard</li>
+                    <li>Learning skills</li>
+                    <li>Becoming financially strong</li>
+                    <li>Preparing a separate home</li>
+                    <li>Waiting for your degree to complete</li>
+                </ul>
+            </div>
+            <div class="subtitle-credit">
+                For My Manooo — by Aamir Sohail
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="photo-gallery" id="gallery">
+        <h2 class="section-title">Our Moments</h2>
+        <div class="polaroid-gallery">
+            <!-- These are placeholders for pictures that will be added directly into the project directory -->
+            <div class="polaroid">
+                <div class="polaroid-image skeleton">
+                    <i class="fas fa-image"></i>
+                    <span>Add Iman's Photo Here</span>
+                </div>
+                <div class="polaroid-caption">My Favorite Person</div>
+            </div>
+            <div class="polaroid rotate-right">
+                <div class="polaroid-image skeleton">
+                    <i class="fas fa-image"></i>
+                    <span>Add Iman's Photo Here</span>
+                </div>
+                <div class="polaroid-caption">Perfect</div>
+            </div>
+            <div class="polaroid rotate-left">
+                <div class="polaroid-image skeleton">
+                    <i class="fas fa-image"></i>
+                    <span>Add Iman's Photo Here</span>
+                </div>
+                <div class="polaroid-caption">Beautiful</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Counter Footer -->
+    <footer class="love-footer">
+        <div class="love-counter">
+            <p>Days since I fell for you</p>
+            <div class="counter-box">
+                <span id="daysCounter">0</span>
+                <span>Days</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Secret Section Trigger -->
+    <div id="secretTrigger" class="secret-trigger">
+        <i class="fas fa-heart"></i>
+    </div>
+
+    <!-- Full Screen Secret Overlay -->
+    <div id="secretOverlay" class="secret-overlay hidden">
+        <div class="secret-content">
+            <h1 class="glowing-text">"Aamir will always choose Iman."</h1>
+            <p class="close-secret">Click anywhere to return</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
